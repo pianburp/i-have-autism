@@ -6,6 +6,10 @@ No autism diagnosis is needed to use this skill.
 
 ## Before and after
 
+**Prompt:**
+
+> My Node.js server won't start. The error says `PORT` is missing. What should I do?
+
 **Before:**
 
 > Great question! There are a few possible reasons why your server might not be starting, and the good news is that this is usually straightforward to resolve. I'd recommend taking a look at your environment variables and making sure everything is configured correctly. You might also want to check your logs for more information. Let me know if you'd like me to walk you through the troubleshooting process!
