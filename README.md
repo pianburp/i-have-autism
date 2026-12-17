@@ -16,7 +16,11 @@ No autism diagnosis is needed to use this skill.
 
 **After:**
 
-> The server cannot start because `PORT` is missing. Set `PORT=3000` in `.env`, then run `npm start`; expect the server to listen on port 3000.
+> The server reports that `PORT` is missing.
+>
+> Assumptions: The app reads `PORT` from `.env` and port 3000 is available; neither is confirmed.
+>
+> Set `PORT=3000` in `.env`, then run `npm start`. Success: The server starts and listens on port 3000. If it still reports `PORT` missing, check whether the app loads `.env`.
 
 ## Use
 
