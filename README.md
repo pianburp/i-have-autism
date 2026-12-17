@@ -8,11 +8,11 @@ No autism diagnosis is needed to use this skill.
 
 **Before:**
 
-> It might be a good idea to check your configuration. Let me know if you'd like me to help investigate further.
+> Great question! There are a few possible reasons why your server might not be starting, and the good news is that this is usually straightforward to resolve. I'd recommend taking a look at your environment variables and making sure everything is configured correctly. You might also want to check your logs for more information. Let me know if you'd like me to walk you through the troubleshooting process!
 
 **After:**
 
-> The server cannot start because `PORT` is missing. Set `PORT=3000` in `.env`, then run `npm start`; the server should listen on port 3000.
+> The server cannot start because `PORT` is missing. Set `PORT=3000` in `.env`, then run `npm start`; expect the server to listen on port 3000.
 
 ## Use
 
