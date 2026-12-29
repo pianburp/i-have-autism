@@ -2,8 +2,6 @@
 
 An agent skill for literal, unambiguous communication in engineering work. It asks assistants to lead with the answer, state assumptions, use concrete values, and give actionable verification steps.
 
-No autism diagnosis is needed to use this skill.
-
 ## Before and after
 
 **Prompt:**
